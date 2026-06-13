@@ -1,0 +1,5 @@
+torch>=2.0
+transformers>=4.30
+gradio>=4.0
+tqdm
+datasets>=2.0
